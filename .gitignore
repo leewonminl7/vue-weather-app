@@ -17,9 +17,12 @@ coverage
 
 #local env files
 .env
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
+.vscode/
 !.vscode/extensions.json
 .idea
 *.suo
